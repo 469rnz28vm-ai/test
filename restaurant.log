@@ -1,0 +1,23 @@
+2026-05-03 21:23:58,435 INFO Order created
+2026-05-03 21:23:58,436 INFO Order added to restaurant
+2026-05-03 21:23:58,436 INFO Function name: process_order
+2026-05-03 21:23:58,436 INFO Arguments: args=(<__main__.Restaurant object at 0x000002465FCFA270>, <__main__.Order object at 0x000002465FCFA510>), kwargs={}
+2026-05-03 21:23:58,436 INFO Order status changed to COOKING
+2026-05-03 21:23:58,436 INFO Order is cooking
+2026-05-03 21:23:58,436 INFO Order status changed to READY
+2026-05-03 21:23:58,436 INFO Order is ready
+2026-05-03 21:23:58,436 INFO Result: READY
+2026-05-03 21:23:58,436 INFO Function name: pay
+2026-05-03 21:23:58,436 INFO Arguments: args=(<__main__.Customer object at 0x000002465FCFA3C0>, <__main__.Order object at 0x000002465FCFA510>), kwargs={}
+2026-05-03 21:23:58,436 INFO Ali paid 50
+2026-05-03 21:23:58,436 INFO Result: True
+2026-05-03 21:23:58,436 INFO Order served
+2026-05-03 21:25:11,144 INFO Order created
+2026-05-03 21:25:11,145 INFO Order created
+2026-05-03 21:25:11,145 INFO Function name: pay
+2026-05-03 21:25:11,145 INFO Arguments: args=(<main.Customer object at 0x00000230B6927390>, <main.Order object at 0x00000230B69274D0>), kwargs={}
+2026-05-03 21:25:11,145 INFO Order created
+2026-05-03 21:25:11,145 INFO Function name: pay
+2026-05-03 21:25:11,145 INFO Arguments: args=(<main.Customer object at 0x00000230B6927110>, <main.Order object at 0x00000230B69274D0>), kwargs={}
+2026-05-03 21:25:11,145 INFO Ali paid 30
+2026-05-03 21:25:11,145 INFO Result: True
